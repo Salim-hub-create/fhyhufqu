@@ -1,0 +1,18 @@
+{
+  "name": "Triple Tools - Calculator, Notes & Converter",
+  "short_name": "Triple Tools",
+  "description": "All-in-one app with Calculator, Notes, and Currency Converter",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F6F7F8",
+  "theme_color": "#2C6E58",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%232C6E58' width='192' height='192'/><text x='96' y='120' font-size='100' fill='white' text-anchor='middle' font-weight='bold'>3</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
